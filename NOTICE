@@ -1,0 +1,15 @@
+io.github.abdulmoueed6alvi:jsondiffpatch (jsondiffpatch for Java)
+Copyright (c) 2026 Abdul Moueed Alvi
+
+This library is not affiliated with or endorsed by the jsondiffpatch project.
+
+It ports:
+
+- jsondiffpatch 0.7.7 (https://github.com/benjamine/jsondiffpatch),
+  Copyright (c) 2018 Benjamin Eidelman, MIT License (text in LICENSE).
+
+- diff-match-patch (https://github.com/google/diff-match-patch),
+  Copyright 2018 The diff-match-patch Authors, as published in
+  @dmsnell/diff-match-patch 1.1.0, Apache License 2.0 (text in
+  LICENSE-APACHE-2.0). The port is DiffMatchPatch.java; it was changed from
+  the JavaScript original only to run on the JVM.
