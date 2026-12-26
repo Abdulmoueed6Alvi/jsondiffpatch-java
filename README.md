@@ -17,15 +17,29 @@ jsondiffpatch's, key order included.
   other JSON library, and has its own small JSON reader and writer
 - No dependencies, Java 11 or newer
 
+## Install
+
+From [JitPack](https://jitpack.io/#Abdulmoueed6Alvi/jsondiffpatch-java) (no account needed). Maven:
+
 ```xml
+<repositories>
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+</repositories>
+
 <dependency>
-  <groupId>io.github.abdulmoueed6alvi</groupId>
-  <artifactId>jsondiffpatch</artifactId>
-  <version>0.1.0</version>
+  <groupId>com.github.Abdulmoueed6Alvi</groupId>
+  <artifactId>jsondiffpatch-java</artifactId>
+  <version>v0.1.1</version>
 </dependency>
 ```
 
-Gradle: `implementation("io.github.abdulmoueed6alvi:jsondiffpatch:0.1.0")`
+Gradle: add `maven { url = uri("https://jitpack.io") }` to `repositories`, then
+`implementation("com.github.Abdulmoueed6Alvi:jsondiffpatch-java:v0.1.1")`.
+
+Maven Central (`io.github.abdulmoueed6alvi:jsondiffpatch`) is planned.
 
 ## Use
 
