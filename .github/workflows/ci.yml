@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        java: ["11", "17", "21"]
+        include:
+          - os: windows-latest
+            java: "21"
+          - os: macos-latest
+            java: "21"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+          cache: maven
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install jsondiffpatch for the comparison tests
+        working-directory: src/test/js
+        run: npm ci --no-audit --no-fund
+      - name: Test
+        env:
+          JSONDIFFPATCH_REQUIRE_JS: "1"
+          JSONDIFFPATCH_SEEDS: "1-10"
+        run: mvn -B test
+      - name: Run the example
+        run: java -cp target/classes examples/AuditLog.java
