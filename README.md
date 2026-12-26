@@ -32,12 +32,12 @@ From [JitPack](https://jitpack.io/#Abdulmoueed6Alvi/jsondiffpatch-java) (no acco
 <dependency>
   <groupId>com.github.Abdulmoueed6Alvi</groupId>
   <artifactId>jsondiffpatch-java</artifactId>
-  <version>v0.1.1</version>
+  <version>v0.1.2</version>
 </dependency>
 ```
 
 Gradle: add `maven { url = uri("https://jitpack.io") }` to `repositories`, then
-`implementation("com.github.Abdulmoueed6Alvi:jsondiffpatch-java:v0.1.1")`.
+`implementation("com.github.Abdulmoueed6Alvi:jsondiffpatch-java:v0.1.2")`.
 
 Maven Central (`io.github.abdulmoueed6alvi:jsondiffpatch`) is planned.
 
